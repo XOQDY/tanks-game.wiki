@@ -15,4 +15,4 @@ We Assign responsibility to the class that has the information needed to fulfill
 ### Creator
 We Assign class World the responsibility to create object tank
 ### Polymorphism
-When related alternatives or behaviors vary by type (class), assign responsibility for the behavior—using polymorphic operations—to the types for which the behavior varies. In each object tank we have base class which is WObject.
+When related alternatives or behaviors vary by type (class), assign responsibility for the behavior using polymorphic operations to the types for which the behavior varies. In each object tank we have base class which is WObject.
