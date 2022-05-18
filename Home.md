@@ -1,3 +1,3 @@
 Welcome to the tanks-game wiki!
-* [[UML Diagram]]
+* [[UML Class diagrams]]
 
